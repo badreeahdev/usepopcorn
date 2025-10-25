@@ -1,7 +1,6 @@
 # usePopcorn 🍿
 
-![App Screenshot](./screenshot.png)  
-_Replace `screenshot.png` with an actual screenshot of your app._
+![App Screenshot](./public/usepopcorn%20.png)
 
 A small **React app** for searching movies (OMDb) and tracking watched movies with ratings. Demonstrates **custom hooks**, **effect cleanup**, **localStorage state persistence**, **keyboard shortcuts**, and a reusable **StarRating** component.
 
